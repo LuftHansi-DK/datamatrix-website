@@ -114,7 +114,7 @@
   "why": {
    "lab": "<section label: why DataMatrix>",
    "quote": "<a short sentence in Hans's voice (first person plural OK): you reach someone who knows your systems, not a ticket number — OWN wording; Hans approves>",
-   "role": "<'ejer og senior IT-konsulent' style>",
+   "role": "<'ejer og senior systemkonsulent' style>",
    "nums": [
     "<label under '{years}': years as DataMatrix>",
     "<label under '30+': years of experience>",
@@ -334,7 +334,7 @@
    "h1": "<headline part 1>",
    "h1b": "<bold>",
    "lead": "<1-2 sentences about trust>",
-   "role": "<ejer og senior IT-konsulent style>",
+   "role": "<ejer og senior systemkonsulent style>",
    "bio": [
     "<para 1: 30+ yrs, SDSU 1990, USA developer → IT director + management>",
     "<para 2: IT is not just tech; best solution for users, operations, bottom line>",
@@ -538,7 +538,7 @@
    "why": {
     "lab": "<section label: why DataMatrix>",
     "quote": "<a short sentence in Hans's voice (first person plural OK): you reach someone who knows your systems, not a ticket number — OWN wording; Hans approves>",
-    "role": "<'ejer og senior IT-konsulent' style>",
+    "role": "<'ejer og senior systemkonsulent' style>",
     "nums": [
      "<label under '{years}': years as DataMatrix>",
      "<label under '30+': years of experience>",
