@@ -22,6 +22,8 @@ Source of truth for contact data: `src/data/site.json` (use tokens, never hard-c
 ## Hans (bio — facts fixed, wording free)
 - B.Sc. in Management Information Systems, San Diego State University, 1990.
 - Then years in the USA: first developer of database systems, later IT director and member of the management.
+- Hans's title is "senior systemkonsulent" / "senior systems consultant" (Hans, 30 Nov 2026), never "senior IT-konsulent". "Selvstændig IT-konsulent" stays for his self-employed years before 2004.
+- "Medlem af ledelsen" / "member of management" refers only to the US company (bio and timeline). For DataMatrix, Hans's role line is "Ejer og senior systemkonsulent" / "Owner and senior systems consultant" (Hans, 30 Nov 2026); never "medlem af ledelsen" or "bestyrelsen" for his DataMatrix role.
 - Back in Denmark: self-employed IT consultant for several years, then founded DataMatrix in 2004.
 - Portrait: real photo `/img/hans.jpg` only.
 

@@ -114,7 +114,7 @@
   "why": {
    "lab": "Hvorfor DataMatrix",
    "quote": "Når I ringer, taler I med én, der kender jeres systemer — ikke et sagsnummer.",
-   "role": "ejer og senior IT-konsulent",
+   "role": "ejer og senior systemkonsulent",
    "nums": [
     "år som DataMatrix",
     "års erfaring",
@@ -334,7 +334,7 @@
    "h1": "Valget af IT-partner er",
    "h1b": "en tillidssag",
    "lead": "Tillid til, at vi rådgiver med jeres interesser forrest. At vi holder, hvad vi lover. Og at vi er til at få fat på, når det virkelig gælder.",
-   "role": "Ejer og senior IT-konsulent",
+   "role": "Ejer og senior systemkonsulent",
    "bio": [
     "Hans har arbejdet med IT-systemer og IT-sikkerhed i mere end 30 år. Han blev uddannet Bachelor of Science i Management Information Systems fra San Diego State University i 1990 og arbejdede derefter en årrække i USA — først som udvikler af databasesystemer, siden som IT-chef og medlem af ledelsen.",
     "Den baggrund præger stadig rådgivningen: IT er ikke bare teknik. Det handler om at finde den løsning, der er bedst for den enkelte virksomhed — for brugerne, for driften og for bundlinjen.",
@@ -537,7 +537,7 @@
    "why": {
     "lab": "Why DataMatrix",
     "quote": "When you call, you talk to someone who knows your systems — not a ticket number.",
-    "role": "owner and senior IT consultant",
+    "role": "owner and senior systems consultant",
     "nums": [
      "years as DataMatrix",
      "years of experience",
@@ -857,7 +857,7 @@
      "p": "An AI and Copilot review, AI security and a year of AI oversight in one agreement with one regular contact. From DKK 4,500 per month for 12 months, excluding VAT."
     },
     "om": {
-     "role": "Owner, member of management and senior IT consultant",
+     "role": "Owner and senior systems consultant",
      "bio": [
       "Hans has worked with IT systems and IT security for more than 30 years. After earning a Bachelor of Science in Management Information Systems from San Diego State University in 1990, he spent several years working in the USA – first developing database systems, then as IT director and a member of management.",
       "Back in Denmark, he worked as an independent IT consultant and founded DataMatrix in {founded}. Assignments have ranged from local businesses to international projects. He holds the Microsoft Certified: Azure Administrator Associate (AZ-104) certification.",
@@ -1367,7 +1367,7 @@
     "p": "AI- og Copilot-tjek, AI-sikring og et års AI-tilsyn i én aftale med én fast kontaktperson. Fra 4.500 kr. pr. måned i 12 måneder, ekskl. moms."
    },
    "om": {
-    "role": "Ejer, medlem af ledelsen og senior IT-konsulent",
+    "role": "Ejer og senior systemkonsulent",
     "bio": [
      "Hans har arbejdet med IT-systemer og IT-sikkerhed i mere end 30 år. Efter en Bachelor of Science i Management Information Systems fra San Diego State University i 1990 arbejdede han en årrække i USA – først som udvikler af databasesystemer, siden som IT-direktør og medlem af ledelsen.",
      "Tilbage i Danmark arbejdede han som selvstændig IT-konsulent og grundlagde DataMatrix i {founded}. Opgaverne har spændt fra lokale virksomheder til internationale projekter. Han har certificeringen Microsoft Certified: Azure Administrator Associate (AZ-104).",
