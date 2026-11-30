@@ -570,7 +570,7 @@
      "lab": "IT operations · security · digital employees · since {founded}",
      "h1": "Experienced IT specialists.",
      "h1b": "AI agents that work as digital employees.",
-     "lead": "We run and secure IT for Danish businesses – typically with 50 to 150 employees, with or without their own IT department. And we put AI agents to work as digital employees in your own Microsoft 365. Anything requiring approval waits for one of your people.",
+     "lead": "We run and secure IT for Danish businesses – typically with 10 to 200 employees, with or without their own IT department. And we put AI agents to work as digital employees in your own Microsoft 365. Anything requiring approval waits for one of your people.",
      "cta2": "See what we take care of",
      "trust": [
       "Since {founded}",
@@ -729,7 +729,7 @@
       ],
       [
        "Are we too small – or too big – for you?",
-       "Our centre of gravity is businesses with 50 to 150 employees, but we fit the agreement to you – from an ongoing operations agreement to individual tasks."
+       "Our centre of gravity is businesses with 10 to 200 employees, but we fit the agreement to you – from an ongoing operations agreement to individual tasks."
       ],
       [
        "Do you come to our premises?",
@@ -914,7 +914,7 @@
     },
     "who": {
      "lab": "Who we work for",
-     "h": "Typically 50 to 150 employees.",
+     "h": "Typically 10 to 200 employees.",
      "hb": "With or without an IT department.",
      "p": "Our centre of gravity is the mid-sized Danish business. Every size is welcome, and the agreement is shaped around what you need.",
      "items": [
@@ -927,7 +927,7 @@
        "Then we are your IT department – with a regular contact person, a team of experienced technicians behind them and, by agreement, a regular weekly day on site."
       ]
      ],
-     "note": "If you are fewer than 50, you are just as welcome."
+     "note": "If you are fewer than 10, you are just as welcome."
     },
     "teaser": {
      "lab": "Digital employees",
@@ -1057,7 +1057,7 @@
       ],
       [
        "Is this only for large companies?",
-       "No. The gain comes from choosing the right tasks – whether you are 20 or 150. We start with one concrete task."
+       "No. The gain comes from choosing the right tasks – whether you are 10 or 200. We start with one concrete task."
       ],
       [
        "What does it cost?",
@@ -1080,7 +1080,7 @@
     "lab": "IT-drift · sikkerhed · digitale medarbejdere · siden {founded}",
     "h1": "Erfarne IT-specialister.",
     "h1b": "AI-agenter som digitale medarbejdere.",
-    "lead": "Vi driver og sikrer IT for danske virksomheder – typisk med 50 til 150 medarbejdere, med eller uden egen IT-afdeling. Og vi sætter AI-agenter i arbejde som digitale medarbejdere i jeres egen Microsoft 365. Det, der kræver et ja, venter på en af jeres egne.",
+    "lead": "Vi driver og sikrer IT for danske virksomheder – typisk med 10 til 200 medarbejdere, med eller uden egen IT-afdeling. Og vi sætter AI-agenter i arbejde som digitale medarbejdere i jeres egen Microsoft 365. Det, der kræver et ja, venter på en af jeres egne.",
     "cta2": "Se, hvad vi tager os af",
     "trust": [
      "Siden {founded}",
@@ -1239,7 +1239,7 @@
      ],
      [
       "Er vi for små – eller for store – til jer?",
-      "Vores tyngdepunkt er virksomheder med 50 til 150 medarbejdere, men vi tilpasser aftalen til jer – fra en fast driftsaftale til enkelte opgaver."
+      "Vores tyngdepunkt er virksomheder med 10 til 200 medarbejdere, men vi tilpasser aftalen til jer – fra en fast driftsaftale til enkelte opgaver."
      ],
      [
       "Kommer I ud til os?",
@@ -1424,7 +1424,7 @@
    },
    "who": {
     "lab": "Hvem vi er til",
-    "h": "Typisk 50 til 150 medarbejdere.",
+    "h": "Typisk 10 til 200 medarbejdere.",
     "hb": "Med eller uden egen IT-afdeling.",
     "p": "Vores tyngdepunkt er den mellemstore danske virksomhed. Alle størrelser er velkomne, og aftalen bliver skruet sammen efter jeres behov.",
     "items": [
@@ -1437,7 +1437,7 @@
       "Så er vi jeres IT-afdeling – med en fast kontaktperson, et hold af erfarne teknikere bag og efter aftale en fast ugentlig dag hos jer."
      ]
     ],
-    "note": "Er I færre end 50, er I lige så velkomne."
+    "note": "Er I færre end 10, er I lige så velkomne."
    },
    "teaser": {
     "lab": "Digitale medarbejdere",
@@ -1567,7 +1567,7 @@
      ],
      [
       "Er det kun for store virksomheder?",
-      "Nej. Gevinsten kommer af at vælge de rigtige opgaver – uanset om I er 20 eller 150. Vi begynder med én konkret opgave."
+      "Nej. Gevinsten kommer af at vælge de rigtige opgaver – uanset om I er 10 eller 200. Vi begynder med én konkret opgave."
      ],
      [
       "Hvad koster det?",

@@ -85,7 +85,7 @@ These additions apply to look L only; the other looks keep their existing copy. 
 
 Approved by Hans on 30 Nov 2026. Look L only; the dormant looks I/M/K are unchanged.
 
-- Audience: Danish SMB, **typically** 50–150 employees, with or without their own IT department. Every size is welcome ("Er I færre end 50, er I lige så velkomne"). This is positioning, not a claim about the customer base: never write "most of our customers have 50–150".
+- Audience: Danish SMB, **typically** 10–200 employees ("typisk 10 til 200 medarbejdere"; Hans changed the range from 50–150 on 30 Nov 2026), with or without their own IT department. Every size is welcome ("Er I færre end 10, er I lige så velkomne"). This is positioning, not a claim about the customer base: never write "most of our customers have 10–200".
 - Team wording: "vi", "holdet", "vores teknikere", "et fast hold af erfarne IT-konsulenter" (human consultants plus AI agents) are approved. Never write a headcount, "4–5", "ansatte", or that the work depends on one person.
   Niels Bertelsen and Niels Nordal get neutral role lines ("Konsulent · netværk", "Konsulent · drift og support"); no "eget firma" and no "fast tilknyttet konsulent".
 - Hans is described as owner with overall responsibility for all customer agreements, not as personally involved in every customer.
