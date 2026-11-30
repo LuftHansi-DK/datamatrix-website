@@ -10,16 +10,17 @@ import FrontK from "./FrontK.astro";
 import FrontM from "./FrontM.astro";
 import Inner from "./Inner.astro";
 import AiDiagram from "./AiDiagram.astro";
+import AiL from "./AiL.astro";
 import { copy, type Look } from "./lib";
 interface Props { look: Look; route: string; post?: any }
 const { look, route, post } = Astro.props;
 const META: Record<string, [string | undefined, string]> = {
-  "": ["AI-agenter og IT-drift for mindre virksomheder", "AI-agenter som digitale medarbejdere og en fast IT-partner til drift, sikkerhed og backup for små og mellemstore virksomheder."],
-  en: ["AI agents and IT operations for small businesses", "AI agents that work as digital employees, plus a regular IT partner for operations, security and backup for small and mid-sized businesses."],
+  "": ["IT-drift og AI-agenter for danske virksomheder", "Fast IT-partner til drift, sikkerhed og backup – og AI-agenter som digitale medarbejdere i jeres egen Microsoft 365."],
+  en: ["IT operations and AI agents for Danish businesses", "A regular IT partner for operations, security and backup – plus AI agents that work as digital employees in your own Microsoft 365."],
   ai: ["AI-agenter som digitale medarbejdere", "AI-agenter kan sortere henvendelser og skrive udkast til svar som digitale medarbejdere. Et menneske godkender, før noget sendes, ændres eller købes."],
   "en/ai": ["AI agents as digital employees", "AI agents can sort requests and draft replies as digital employees. A human approves before anything is sent, changed or bought."],
-  ydelser: ["Ydelser", "Drift, IT-sikkerhed, backup, Microsoft 365 og infrastruktur. Vi tilbyder også AI-tjek, AI-sikring, AI-tilsyn og AI-start — priser fra 8.500 kr. ekskl. moms."],
-  om: ["Om DataMatrix", "DataMatrix blev grundlagt i 2004 af Hans Kristiansen. Senior IT-rådgivning med fokus på sikkerhed, driftssikkerhed og bundlinje."],
+  ydelser: ["Ydelser", "Drift, IT-sikkerhed, backup, Microsoft 365 og infrastruktur for danske virksomheder – som fast driftsaftale eller enkeltopgaver, også side om side med jeres egen IT-afdeling."],
+  om: ["Om DataMatrix", "Et fast hold af erfarne IT-konsulenter og AI-agenter, grundlagt i 2004 af Hans Kristiansen. IT-drift, sikkerhed og rådgivning for danske virksomheder."],
   kontakt: ["Kontakt", "Kontakt DataMatrix: ring +45 2026 1188 eller skriv til kontakt@datamatrix.dk."],
   fjernsupport: ["Fjernsupport", "Fjernsupport fra DataMatrix: ring først, og hent derefter programmet, så vi kan se med på din skærm."],
   privatliv: ["Privatliv", "Privatlivspolitik for datamatrix.dk: ingen cookies, ingen sporing."],
@@ -34,11 +35,12 @@ const Front = look === "l" ? FrontL : look === "k" ? FrontK : look === "m" ? Fro
 const front = route === "" || route === "en";
 const englishAi = route === "en/ai";
 const lang = route === "en" || englishAi ? "en" : "da";
-const agent = englishAi ? copy(look).en.ai : null;
+const agent = englishAi && look !== "l" ? copy(look).en.ai : null;
 ---
 <LookBase look={look} lang={lang} title={title} description={description} path={path} solid={!front}>
   {front && <Front look={look} lang={lang} />}
   {!front && !isPost && !englishAi && <Inner look={look} page={route} />}
+  {englishAi && look === "l" && <AiL lang="en" />}
   {agent && <>
     <div class="page-hero"><div class="wrap">
       <h1>{agent.agentH}</h1>

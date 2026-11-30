@@ -1,0 +1,58 @@
+---
+// Look L's AI page (/ai/ and /en/ai/): everything about AI agents lives here, the front page only teases it.
+import { copy, site, PAGE_PHOTO } from './lib';
+import Photo from './Photo.astro';
+import PhotoL from './PhotoL.astro';
+import FlowL from './FlowL.astro';
+const { lang = 'da' } = Astro.props;
+const raw = copy('l');
+const c = (lang === 'en' ? raw.en : raw).extra.dag;
+const {digital, ai, packages: pk, aiBundle, aiPage: a, cta, ui} = c;
+const servicesHref = lang === 'en' ? '/en/#services' : '/ydelser/';
+const harness = ['Hermes Agent', 'OpenClaw', lang === 'en' ? 'Own Grok bot' : 'Egen Grok-bot', 'OpenAI Dots'];
+const wide = '(max-width: 700px) calc(100vw - 44px), (max-width: 1040px) calc(100vw - 80px), 960px';
+---
+<div class="page-hero">
+ <div class="bgp"><Photo look="l" slot={PAGE_PHOTO.ai} eager /></div>
+ <div class="wrap"><span class="lab">{a.lab}</span><h1>{a.h1} <b>{a.h1b}</b></h1><p class="lead">{a.lead}</p></div>
+</div>
+<div class="dl-front">
+<section id="digital" class="dl-digital"><div class="wrap">
+ <div class="dl-chap"><span class="dl-lab">{digital.lab}</span><div><h2>{digital.h}<em>{digital.hb}</em></h2><p>{digital.p}</p></div></div>
+ <p class="dl-avail">{digital.avail}</p>
+ <p class="dl-platform">{digital.platform}</p>
+</div></section>
+<section id="eksempler" class="dl-exp"><div class="wrap">
+ <div class="dl-chap"><span class="dl-lab">{digital.exLab}</span><h2>{digital.exH}<em>{digital.exHb}</em></h2></div>
+ <div class="dl-cases dl-examples">{digital.cases.map(([h,p]: string[]) => <article><h3>{h}</h3><p>{p}</p></article>)}</div>
+ <p class="dl-case-note">{digital.note}</p>
+ <figure class="dl-inline-photo"><PhotoL sizes={wide} name="rack-plant" alt={c.photos['rack-plant']}/></figure>
+</div></section>
+<section id="copilot"><div class="wrap">
+ <div class="dl-chap"><span class="dl-lab">{a.copilotLab}</span><div><h2>{a.copilotH}<em>{a.copilotHb}</em></h2><p>{a.copilotP}</p></div></div>
+ <div class="dl-exp-grid dl-four">{a.copilot.map(([h,p]: string[]) => <article><h3>{h}</h3><p>{p}</p></article>)}</div>
+</div></section>
+<section id="saadan" class="dl-night"><div class="wrap">
+ <div class="dl-ai-g"><div><span class="dl-lab">{ai.lab}</span><h2>{ai.h}<em>{ai.hb}</em></h2><p>{ai.p}</p><blockquote class="dl-rule">{ai.rule}</blockquote></div><FlowL c={ai}/></div>
+ <h3 class="dl-rules-h">{a.rulesH}</h3>
+ <div class="dl-rules4">{a.rules.map(([h,p]: string[], i: number) => <div><span class="dl-n">{i+1}</span><h3>{h}</h3><p>{p}</p></div>)}</div>
+ <figure class="dl-inline-photo"><PhotoL sizes={wide} name="people-approve" alt={c.photos['people-approve']} /></figure>
+</div></section>
+<section class="dl-steps"><div class="wrap"><span class="dl-lab">{a.startLab}</span><h2 class="dl-h2s">{a.startH}</h2>
+ <ol class="dl-st4">{a.start.map(([h,p]: string[], i: number) => <li><span class="dl-n">{i+1}</span><h3>{h}</h3><p>{p}</p></li>)}</ol>
+ <p class="dl-engage">{a.baseNote} <a href={servicesHref}>{a.baseLink} →</a></p>
+</div></section>
+<section id="pakker" class="dl-pkgs"><div class="wrap">
+ <div class="dl-chap"><span class="dl-lab">{pk.lab}</span><div><h2>{pk.h}<em>{pk.hb}</em></h2><p>{pk.p}</p></div></div>
+ <div class="dl-pk-g">{pk.items.map((p: any, i: number) => <article class:list={['dl-pk',{'dl-feat':i===0}]}><span class="dl-tag">{p.tag}</span><h3>{p.name}</h3><p>{p.p}</p><div class="dl-you"><b>{ui.you}</b>{p.you}</div><strong class="dl-price">{p.price}</strong><span class="dl-price-term">{p.term}</span></article>)}</div>
+ <p class="dl-pnote">{ui.vat} {pk.note}</p>
+ <div class="dl-bundle"><h3>{aiBundle.h}</h3><p>{aiBundle.p}</p></div>
+ <figure class="dl-inline-photo"><PhotoL sizes={wide} name="people-meeting" alt={c.photos['people-meeting']} /></figure>
+</div></section>
+<section id="harness"><div class="wrap">
+ <div class="dl-chap"><span class="dl-lab">{a.proLab}</span><div><h2>{a.proH}<em>{a.proHb}</em></h2><p>{a.proP}</p><div class="chips">{harness.map((n) => <span>{n}</span>)}</div></div></div>
+ <div class="dl-exp-grid">{a.pro.map(([h,p]: string[]) => <article><h3>{h}</h3><p>{p}</p></article>)}</div>
+</div></section>
+<section class="dl-faq"><div class="wrap"><div class="dl-chap"><span class="dl-lab">{a.faqLab}</span><h2>{a.faqH}</h2></div><div class="dl-faq-g">{a.faq.map(([q,p]: string[],i: number) => <details open={i===0}><summary>{q}</summary><p>{p}</p></details>)}</div></div></section>
+<section id="contact" class="dl-cta"><div class="wrap"><div class="dl-cta-g"><div><span class="dl-lab">{cta.lab}</span><h2>{a.ctaH}<em>{a.ctaHb}</em></h2><p>{cta.p}</p><div class="dl-acts"><a class="dl-btn" href={site.phoneHref}>{ui.call} →</a><a class="dl-btn dl-o" href={`mailto:${site.email}`}>{site.email}</a></div></div><div class="dl-cta-ph"><PhotoL name="desk-pullfocus" alt={c.photos['desk-pullfocus']}/></div></div></div></section>
+</div>
