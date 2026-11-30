@@ -80,3 +80,16 @@ These additions apply to look L only; the other looks keep their existing copy. 
 - AI-start moves from the front page to a look L-only bundle box on /ai/: AI- og Copilot-tjek, AI-sikring and one year of AI-tilsyn, one agreement and one regular contact, from DKK 4,500 per month for 12 months excluding VAT.
 - Timeline/today line: IT partner for companies "fra lokale firmaer til internationale koncerner" (look L /om/).
 - Certification: Hans holds Microsoft Certified: Azure Administrator Associate (AZ-104), renewed 17 Nov 2026 (Hans OK 17 Nov 2026, t148u). Plain text only; no logo, no expiry date. No other certifications are claimed.
+
+## Look L: audience, team wording and AI page (Hans OK 30 Nov 2026)
+
+Approved by Hans on 30 Nov 2026. Look L only; the dormant looks I/M/K are unchanged.
+
+- Audience: Danish SMB, **typically** 10–200 employees ("typisk 10 til 200 medarbejdere"; Hans changed the range from 50–150 on 30 Nov 2026), with or without their own IT department. Every size is welcome ("Er I færre end 10, er I lige så velkomne"). This is positioning, not a claim about the customer base: never write "most of our customers have 10–200".
+- Team wording: "vi", "holdet", "vores teknikere", "et fast hold af erfarne IT-konsulenter" (human consultants plus AI agents) are approved. Never write a headcount, "4–5", "ansatte", or that the work depends on one person.
+  Niels Bertelsen and Niels Nordal get neutral role lines ("Konsulent · netværk", "Konsulent · drift og support"); no "eget firma" and no "fast tilknyttet konsulent".
+- Hans is described as owner with overall responsibility for all customer agreements, not as personally involved in every customer.
+- Prelude was done through DataMatrix for its customer **Brüel & Kjær Vibro** (may be named; replaces the earlier "anonymous machinery-monitoring supplier" rule). "Vores erfaring" framing is fine. No superlatives ("verdens største") and no project value on the site. The front page carries one Prelude line only.
+- Everyday AI-agent examples (all 12 approved for /ai/#eksempler, always with the human-approval note): shared inbox, customer quotes, supplier quotes, invoice against order, payment reminders, new employee, leavers, meeting booking, meeting notes, handbook answers, IT first aid, backups and renewals. Example 12 is something the **customer's** agent does; it is not a live DataMatrix alarm-triage service (that claim stays banned).
+- Package prices appear on /ai/ only (and its JSON-LD offers). Not on the front page and not in the services SEO description.
+- Approved lines kept: "International erfaring, dansk nærhed." and "Samme omhu, uanset om I er 5 eller 500."

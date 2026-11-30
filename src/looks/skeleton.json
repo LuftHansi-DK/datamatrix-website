@@ -697,8 +697,6 @@
       "term": "Text"
      }
     ],
-    "matureH": "Text",
-    "matureP": "Text",
     "note": "Text"
    },
    "base": {
@@ -726,7 +724,8 @@
     ],
     "missH": "Text",
     "missP": "Text",
-    "engage": "Text"
+    "engage": "Text",
+    "link": "Text"
    },
    "steps": {
     "lab": "Text",
@@ -819,9 +818,7 @@
     "toast1": "Text",
     "toast1p": "Text",
     "toast2": "Text",
-    "toast2p": "Text",
-    "before": "Text",
-    "after": "Text"
+    "toast2p": "Text"
    },
    "photos": {
     "people-approve": "Text",
@@ -847,6 +844,10 @@
      [
       "Text",
       "Text"
+     ],
+     [
+      "Text",
+      "Text"
      ]
     ]
    },
@@ -859,37 +860,58 @@
     "cases": [
      [
       "Text",
+      "Text"
+     ],
+     [
       "Text",
       "Text"
      ],
      [
       "Text",
+      "Text"
+     ],
+     [
       "Text",
       "Text"
      ],
      [
       "Text",
+      "Text"
+     ],
+     [
       "Text",
       "Text"
      ],
      [
       "Text",
+      "Text"
+     ],
+     [
       "Text",
       "Text"
      ],
      [
       "Text",
+      "Text"
+     ],
+     [
       "Text",
       "Text"
      ],
      [
       "Text",
+      "Text"
+     ],
+     [
       "Text",
       "Text"
      ]
     ],
     "note": "Text",
-    "platform": "Text"
+    "platform": "Text",
+    "exLab": "Text",
+    "exH": "Text",
+    "exHb": "Text"
    },
    "aiBundle": {
     "h": "Text",
@@ -950,6 +972,165 @@
       "Text"
      ]
     ]
+   },
+   "who": {
+    "lab": "Text",
+    "h": "Text",
+    "hb": "Text",
+    "p": "Text",
+    "items": [
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ]
+    ],
+    "note": "Text"
+   },
+   "teaser": {
+    "lab": "Text",
+    "h": "Text",
+    "hb": "Text",
+    "p": "Text",
+    "items": [
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ]
+    ],
+    "link": "Text"
+   },
+   "aiPage": {
+    "lab": "Text",
+    "h1": "Text",
+    "h1b": "Text",
+    "lead": "Text",
+    "copilotLab": "Text",
+    "copilotH": "Text",
+    "copilotHb": "Text",
+    "copilotP": "Text",
+    "copilot": [
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ]
+    ],
+    "rulesH": "Text",
+    "rules": [
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ]
+    ],
+    "startLab": "Text",
+    "startH": "Text",
+    "start": [
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ]
+    ],
+    "baseNote": "Text",
+    "baseLink": "Text",
+    "proLab": "Text",
+    "proH": "Text",
+    "proHb": "Text",
+    "proP": "Text",
+    "pro": [
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ]
+    ],
+    "faqLab": "Text",
+    "faqH": "Text",
+    "faq": [
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ],
+     [
+      "Text",
+      "Text"
+     ]
+    ],
+    "ctaH": "Text",
+    "ctaHb": "Text"
    }
   }
  }

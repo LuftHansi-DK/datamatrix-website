@@ -22,7 +22,7 @@ const ld = {
   areaServed: [{ "@type": "AdministrativeArea", name: "Sjælland" }, { "@type": "Country", name: "Danmark" }],
   knowsLanguage: ["da", "en"], image: "https://www.datamatrix.dk/og.png", logo: "https://www.datamatrix.dk/img/mark.svg",
   knowsAbout: ["IT-drift", "IT-sikkerhed", "Backup", "Disaster recovery", "Microsoft 365", "Azure", "Virtualisering", "Netværk", "AI i drift", "AI-agenter", "AI agents", "AI-tjek", "AI-sikring", "AI-tilsyn", "AI-start"],
-  hasOfferCatalog: {
+  ...(aiPage ? { hasOfferCatalog: {
     "@type": "OfferCatalog", name: da ? "AI-pakker" : "AI packages",
     itemListElement: [
       { name: "AI-tjek", minPrice: 8500, monthly: false },
@@ -40,11 +40,11 @@ const ld = {
         ...(monthly ? { unitCode: "MON" } : {}),
       },
     })),
-  },
+  } } : {}),
 };
 const nav = da
-  ? [["/ai/", "AI i drift", "ai"], ["/ydelser/", "Ydelser", ""], ["/om/", "Om DataMatrix", ""], ["/indsigt/", "Indsigt", ""], ["/kontakt/", "Kontakt", ""]]
-  : [["/en/ai/", "AI agents", "ai"], ["/en/#services", "Services", ""], ["/en/#about", "About", ""], ["/en/#contact", "Contact", ""]];
+  ? [["/ydelser/", "Ydelser", ""], ["/ai/", "AI-agenter", "ai"], ["/om/", "Om os", ""], ["/indsigt/", "Indsigt", ""], ["/kontakt/", "Kontakt", ""]]
+  : [["/en/#services", "Services", ""], ["/en/ai/", "AI agents", "ai"], ["/en/#about", "About", ""], ["/en/#contact", "Contact", ""]];
 const light = look !== "l" && look !== "m";
 const short = site.phone.replace("+45 ", "");
 ---

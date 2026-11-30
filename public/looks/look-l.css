@@ -313,3 +313,27 @@
 [data-look=l] .dl-exp-grid,[data-look=l] .dl-cases{grid-template-columns:repeat(3,minmax(0,1fr))}
 [data-look=l] .dl-team{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+
+/* Front: who we work for, AI teaser and four-up reassurance. AI page: examples grid and rules heading. */
+[data-look=l] .dl-who{background:var(--paper2)}
+[data-look=l] .dl-who-g{display:grid;gap:20px}
+[data-look=l] .dl-who-g article{background:var(--card);border-radius:var(--r);padding:28px 32px;border-left:4px solid var(--blue-deep);box-shadow:var(--sh);min-width:0}
+[data-look=l] .dl-who-g h3{font-size:1.2rem;margin-bottom:8px}
+[data-look=l] .dl-who-g p{margin:0;font-size:.97rem}
+[data-look=l] .dl-who-foot{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;margin-top:28px}
+[data-look=l] .dl-who-foot p{margin:0;font-size:1rem;color:var(--muted)}
+[data-look=l] .dl-teaser{list-style:none;margin:0 0 32px;padding:0}
+[data-look=l] .dl-teaser li{border-top:1px solid rgba(255,255,255,.14);padding:20px 0}
+[data-look=l] .dl-teaser h3{font-size:1.1rem;margin:0 0 6px}
+[data-look=l] .dl-teaser p{margin:0;font-size:.95rem}
+[data-look=l] .dl-night .dl-btn{background:var(--bronze-soft);color:var(--night)}
+[data-look=l] .dl-night .dl-btn:hover{background:#fff}
+[data-look=l] .dl-rules-h{margin:72px 0 0;font-size:1.2rem}
+[data-look=l] .dl-examples h3{margin-bottom:8px}
+[data-look=l] .dl-examples p{margin:0}
+[data-look=l] #harness .chips{margin-top:22px}
+@media(min-width:700px){
+[data-look=l] .dl-who-g{grid-template-columns:repeat(2,minmax(0,1fr))}
+[data-look=l] .dl-exp-grid.dl-four{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(min-width:1100px){[data-look=l] .dl-exp-grid.dl-four{grid-template-columns:repeat(4,minmax(0,1fr))}}

@@ -133,7 +133,7 @@
    "lab": "Ydelser",
    "h1": "Alt det, der skal til, for at IT",
    "h1b": "bare virker",
-   "lead": "Fast aftale eller enkeltopgaver. Hele IT-driften eller sparring til jeres egen IT-ansvarlige. Vi finder den model, der passer.",
+   "lead": "Fast driftsaftale eller enkeltopgaver. Hele IT-driften eller en ekstra hånd til jeres egen IT-afdeling. Vi finder den model, der passer.",
    "items": [
     {
      "intro": "Den daglige drift, så I kan passe jeres forretning.",
@@ -193,9 +193,9 @@
      "intro": "Praktisk og sikker brug af AI — med udgangspunkt i det, vi selv gør.",
      "bullets": [
       "Klargøring af Microsoft 365 til Copilot: rettigheder, deling og data",
-      "Triage, prioritering og runbooks med AI — et menneske godkender",
+      "Digitale medarbejdere: AI-agenter, der tager faste opgaver i jeres Microsoft 365",
       "Spilleregler for brug af AI i virksomheden",
-      "Se mere på siden om AI i drift"
+      "Se eksempler på siden om AI-agenter"
      ]
     }
    ],
@@ -340,9 +340,9 @@
     "Den baggrund præger stadig rådgivningen: IT er ikke bare teknik. Det handler om at finde den løsning, der er bedst for den enkelte virksomhed — for brugerne, for driften og for bundlinjen.",
     "Efter flere år som selvstændig IT-konsulent i Danmark grundlagde Hans DataMatrix i {founded}. Han er stadig personligt involveret i — og ansvarlig for — alle kunder."
    ],
-   "netH": "Et lille firma med et stærkt netværk",
+   "netH": "Et fast hold med et stærkt netværk",
    "net": [
-    "DataMatrix er bevidst holdt lille. Det giver kort vej, personligt ansvar og en rådgiver, der kender jeres systemer.",
+    "Hos os får I en fast kontaktperson og et hold af erfarne teknikere, der kender jeres systemer.",
     "Bag os står et fast netværk af erfarne teknikere med egne firmaer — specialister i bl.a. netværk og infrastruktur. De træder til ved ferie og sygdom, og når et projekt kræver flere hænder."
    ],
    "timeline": [
@@ -570,13 +570,13 @@
      "lab": "IT operations · security · digital employees · since {founded}",
      "h1": "Experienced IT specialists.",
      "h1b": "AI agents that work as digital employees.",
-     "lead": "We run and secure IT for businesses with and without their own IT department – and put digital employees to work on emails, quotes and paperwork in your own Microsoft 365. They can work around the clock. Anything requiring approval waits for one of your people.",
-     "cta2": "See what a digital employee can do",
+     "lead": "We run and secure IT for Danish businesses – typically with 10 to 200 employees, with or without their own IT department. And we put AI agents to work as digital employees in your own Microsoft 365. Anything requiring approval waits for one of your people.",
+     "cta2": "See what we take care of",
      "trust": [
       "Since {founded}",
-      "30+ years of experience",
-      "Experience from Shell Prelude",
-      "A regular senior contact"
+      "Regular technicians who know your systems",
+      "A regular contact person",
+      "Copilot in your own Microsoft 365"
      ]
     },
     "ai": {
@@ -636,15 +636,13 @@
        "term": "Per month"
       }
      ],
-     "matureH": "An operations agreement – or an outside perspective",
-     "matureP": "We can take care of everything. If you have your own IT department, we complement it with projects, reviews and advice. A regular weekly day on site can also be arranged.",
      "note": "You know the price before the work begins."
     },
     "base": {
-     "lab": "The foundation",
-     "h": "AI depends on your IT.",
-     "hb": "Give it a sound foundation.",
-     "p": "Operations, security, backup and Microsoft 365 remain the foundation. We maintain them according to an agreed plan.",
+     "lab": "Services",
+     "h": "Operations that just run.",
+     "hb": "And a team that knows your systems.",
+     "p": "Operations, security, backup and Microsoft 365 – maintained to an agreed plan, so your people can focus on the business.",
      "items": [
       [
        "Operations and monitoring",
@@ -665,52 +663,53 @@
      ],
      "missH": "The backup that never ran",
      "missP": "A job that never starts sends no failure message. Our monitoring also looks for that missing run.",
-     "engage": "Choose an ongoing agreement or individual tasks. We can handle everything or work alongside your own IT department."
+     "engage": "Choose an ongoing operations agreement or individual tasks – from day-to-day operations to larger projects.",
+     "link": "See all services"
     },
     "steps": {
      "lab": "Getting started",
-     "h": "Four steps towards a clearer picture",
+     "h": "Four steps from a conversation to stable operations",
      "items": [
       [
        "An informal conversation",
-       "Call or write. We can also visit your business."
+       "Call or write. We are also happy to visit you."
       ],
       [
-       "Review the setup",
-       "We review AI tools, permissions, security and backup and give an honest assessment."
+       "Review",
+       "We look at your IT, security, backup and Microsoft 365 and give you an honest picture of where things stand."
       ],
       [
-       "Agree the plan and price",
-       "Priorities come first. You know the price before work starts."
+       "Plan and agreed price",
+       "The most important things come first, and you know the price before work starts."
       ],
       [
-       "Ongoing checks and operations",
-       "We keep watch and let you know when something changes."
+       "Operations and improvement",
+       "We keep watch, report back when something changes and suggest improvements."
       ]
      ]
     },
     "people": {
-     "lab": "The people behind the work",
-     "quote": "Senior specialists who know your systems. And are used to working with a lot at stake.",
-     "p": "DataMatrix was founded in {founded} by Hans Kristiansen, who has worked in IT for more than 30 years, including as IT director and a member of management in the USA. He is a Microsoft Certified Azure Administrator Associate. When Hans takes time off, Niels Bertelsen or Niels Nordal takes over.",
-     "cover": "Your environment is documented so one of us can take over without starting from scratch.",
+     "lab": "The team",
+     "quote": "Experienced technicians who know your systems – and each other's work.",
+     "p": "Behind DataMatrix is a regular team of experienced IT consultants specialising in areas such as networks, infrastructure, security and Microsoft 365 – plus AI agents that do the groundwork. You get a regular contact person, and the team covers holidays and illness. DataMatrix was founded in {founded} by Hans Kristiansen.",
+     "cover": "Some of the people you will meet:",
      "nums": [
       "years as DataMatrix",
       "years of IT experience",
-      "regular senior contact"
+      "regular contact person"
      ],
      "team": [
       {
        "name": "Niels Bertelsen",
-       "role": "Consultant with his own company",
-       "p": "More than 30 years of IT experience, specialising in networks. Together with Hans, he has built the infrastructure at the international manufacturing company.",
+       "role": "Consultant · networks",
+       "p": "More than 30 years of IT experience, specialising in networks. Since 2007 he has helped build the infrastructure at an international manufacturing company.",
        "img": "niels-bertelsen",
        "alt": "Niels Bertelsen"
       },
       {
        "name": "Niels Nordal",
-       "role": "Consultant with his own company",
-       "p": "More than 25 years of experience across a wide range of IT systems. Steps in during holidays, illness and busy periods.",
+       "role": "Consultant · operations and support",
+       "p": "More than 25 years of experience in operations and support across a wide range of IT systems.",
        "img": "niels-nordal",
        "alt": "Niels Nordal"
       }
@@ -725,27 +724,27 @@
        "An outside perspective. We know the IT environments of many different businesses from the inside, and that breadth is hard to build internally. We handle projects, reviews and advice while your people look after daily operations."
       ],
       [
-       "Where is our data when a digital employee works?",
-       "In your own Microsoft 365. We build with Microsoft Copilot and your existing permissions, and data stays in the EU."
+       "What happens when our contact person is on holiday?",
+       "Then one of our other technicians takes over. Your environment is documented, so nobody starts from scratch."
       ],
       [
-       "Can the digital employee send anything on its own?",
-       "No. It writes drafts and prepares. Anything to be sent, paid or changed waits for approval from one of your people."
-      ],
-      [
-       "Are we too small for this?",
-       "Every hour counts in a small business. We start with one concrete task and look at where a digital employee could help you most."
+       "Are we too small – or too big – for you?",
+       "Our centre of gravity is businesses with 10 to 200 employees, but we fit the agreement to you – from an ongoing operations agreement to individual tasks."
       ],
       [
        "Do you come to our premises?",
        "Yes. Much can be handled remotely, but a regular weekly day on site can be arranged."
+      ],
+      [
+       "What about AI?",
+       "We put AI agents to work as digital employees in your own Microsoft 365. Nothing is sent, changed or bought until a human has said yes."
       ]
      ]
     },
     "cta": {
      "lab": "Contact",
-     "h": "Which task would you give a digital employee?",
-     "hb": "Let’s find it together.",
+     "h": "Let's talk about your IT",
+     "hb": "– and where AI can help.",
      "p": "Call or email to arrange an informal conversation, with no obligation."
     },
     "ui": {
@@ -757,10 +756,8 @@
      "illustration": "Illustration",
      "toast1": "Backup job missing",
      "toast1p": "No run started overnight.",
-     "toast2": "A person is notified",
-     "toast2p": "The missing run has been detected.",
-     "before": "Before",
-     "after": "After"
+     "toast2": "A technician is notified",
+     "toast2p": "The missing run has been detected."
     },
     "photos": {
      "people-approve": "Hands at a laptop showing a task proposed by AI agents awaiting approval.",
@@ -771,21 +768,25 @@
      "review-table": "Illustration: A report with charts and a fountain pen on a wooden table."
     },
     "exp": {
-     "lab": "Experience",
+     "lab": "Peace of mind",
      "h": "International experience, a personal Danish approach.",
      "hb": "The same care, whether you are 5 or 500.",
      "items": [
       [
-       "The world’s largest floating facility",
-       "As an external consultant for an international machinery monitoring supplier, Hans was sent to Singapore and South Korea to work on Shell’s Prelude – the world’s largest floating offshore facility, a project estimated at around DKK 100 billion. His work involved some of its most sensitive systems: vibration monitoring for the gas turbines."
+       "A regular contact person",
+       "You know who to call. Behind your contact person is the team, which covers holidays, illness and busy periods."
       ],
       [
-       "International production since 2007",
-       "Since 2007, we have built and operated large parts of the infrastructure at an international manufacturing company – today alongside its own IT department."
+       "A documented environment",
+       "Your environment is documented so one of our technicians can take over without starting from scratch."
       ],
       [
-       "A broader perspective",
-       "We know the IT environments of many different businesses from the inside. That brings an outside perspective an IT department can rarely gain internally."
+       "Monitored around the clock",
+       "Alarms and backup checks run around the clock – and we also notice the backup that never started."
+      ],
+      [
+       "The big jobs too",
+       "Our experience ranges from local businesses to international projects – including work for Brüel & Kjær Vibro on Shell's Prelude facility and, since 2007, at an international manufacturing company."
       ]
      ]
     },
@@ -798,37 +799,58 @@
      "cases": [
       [
        "Shared inbox",
-       "Every morning, an employee spends 45 minutes sorting and forwarding emails from info@.",
-       "By 7 am, emails are sorted, routed to the right person and have draft replies. Ten minutes of approval."
+       "Sorts info@ and orders@, routes each email to the right person and prepares a draft reply."
       ],
       [
-       "Quotes and order confirmations",
-       "The salesperson copies from old quotes and the price list. Half an hour per quote.",
-       "A draft is ready based on the customer’s email and the price list. A person checks and sends it."
+       "Customer quotes",
+       "Drafts quotes from the customer's email and the price list. The salesperson checks and sends."
       ],
       [
-       "Receipts and invoices",
-       "Invoices are checked against orders by hand.",
-       "The agent matches them and flags discrepancies. Accounts approves."
+       "Supplier quotes",
+       "Puts three quotes side by side: price, delivery and conditions."
+      ],
+      [
+       "Invoice against order",
+       "Matches invoices with orders and flags discrepancies for accounts."
+      ],
+      [
+       "Payment reminders",
+       "Finds overdue invoices and writes friendly reminders. Accounts presses send."
+      ],
+      [
+       "New employee",
+       "Prepares the account, licence, groups and welcome email from HR's note. IT approves before anything is created."
+      ],
+      [
+       "Leavers",
+       "Prepares the checklist – close access, hand over mailbox and files – so nothing is forgotten."
+      ],
+      [
+       "Booking meetings",
+       "Finds free slots in the calendars and proposes a meeting. You confirm."
+      ],
+      [
+       "Meeting notes",
+       "Minutes and a task list appear in Teams shortly after the meeting. The organiser approves."
       ],
       [
        "A handbook that answers",
-       "New colleagues ask the manager the same questions: holidays, IT, rules.",
-       "The answer comes from your own documents, with a link to the source."
-      ],
-      [
-       "Meeting notes and follow-up",
-       "Nobody has time to write the minutes, and tasks get forgotten.",
-       "Minutes and a task list appear in Teams shortly after the meeting. The meeting organiser approves."
+       "Answers questions about holidays, IT and rules from your own documents, with a link to the source."
       ],
       [
        "IT first aid",
-       "“The printer isn’t working” ends up with the manager.",
-       "The agent guides the employee, opens a ticket with us including the details, and hands over to a person when needed."
+       "Guides the employee, opens a ticket with us including the details and hands over to a technician when needed."
+      ],
+      [
+       "Backups and renewals",
+       "Your agent reads last night's backup reports and keeps an eye on expiring licences, certificates and contracts – and tells your IT contact briefly what needs action."
       ]
      ],
-     "note": "Examples. Times are illustrative and depend on your working day.",
-     "platform": "Built in your own Microsoft 365 with Microsoft Copilot. Data stays in your environment and in the EU, and you own the agent."
+     "note": "Examples. A human approves before anything is sent, changed or bought.",
+     "platform": "Built in your own Microsoft 365 with Microsoft Copilot. Data stays in your environment and in the EU, and you own the agent.",
+     "exLab": "Examples",
+     "exH": "Twelve everyday tasks",
+     "exHb": "a digital employee can take on."
     },
     "aiBundle": {
      "h": "Everything in one agreement: AI-start",
@@ -838,14 +860,14 @@
      "role": "Owner, member of management and senior IT consultant",
      "bio": [
       "Hans has worked with IT systems and IT security for more than 30 years. After earning a Bachelor of Science in Management Information Systems from San Diego State University in 1990, he spent several years working in the USA – first developing database systems, then as IT director and a member of management.",
-      "Back in Denmark, he worked as an independent IT consultant and founded DataMatrix in {founded}. Assignments have ranged from local businesses to international projects with a lot at stake. He holds the Microsoft Certified: Azure Administrator Associate (AZ-104) certification.",
-      "That background shapes his advice: IT is more than technology; it is about the solution that works best for users, operations and the bottom line. Hans is personally involved in – and responsible for – every customer."
+      "Back in Denmark, he worked as an independent IT consultant and founded DataMatrix in {founded}. Assignments have ranged from local businesses to international projects. He holds the Microsoft Certified: Azure Administrator Associate (AZ-104) certification.",
+      "That background shapes his advice: IT is more than technology; it is about the solution that works best for users, operations and the bottom line. As owner, Hans has overall responsibility for every customer agreement."
      ],
-     "expH": "Experience where the stakes are high",
+     "expH": "Experience at every scale",
      "exp": [
       [
        "Shell Prelude",
-       "As an external consultant for an international machinery monitoring supplier, Hans was responsible for large parts of its internal infrastructure in Denmark for several years. He was sent to Singapore and South Korea to work on Shell’s Prelude – the world’s largest floating offshore facility, estimated at around DKK 100 billion – on some of its most sensitive systems: vibration monitoring for its gas turbines."
+       "For our customer Brüel & Kjær Vibro, an international supplier of machinery monitoring, we were responsible for large parts of its internal infrastructure in Denmark for several years. Hans was sent to Singapore and South Korea to work on vibration monitoring for the gas turbines on Shell's Prelude facility."
       ],
       [
        "International manufacturing company",
@@ -856,11 +878,11 @@
        "Working in many different businesses lets us see what works – and what does not – across industries and sizes. That perspective is difficult to gain within a single IT department, and it is often where we make the biggest difference for customers with their own IT staff."
       ]
      ],
-     "teamH": "The people behind it",
-     "teamP": "We work closely with a regular network of experienced consultants with their own companies. Two of them know our customers particularly well:",
+     "teamH": "Some of the people you will meet",
+     "teamP": "We work as a regular team of experienced consultants, each with their own speciality – and with AI agents that do the groundwork.",
      "netH": "When it matters",
      "net": [
-      "When Hans is away or ill, Niels Bertelsen or Niels Nordal takes over. If a project needs more hands or a particular speciality, we bring in people from the same regular network.",
+      "The team covers holidays, illness and busy periods, so someone who knows your environment is on hand. If a project needs more hands or a particular speciality, we draw on the same regular people.",
       "Every customer environment is documented so a colleague can take over without starting from scratch. A regular weekly day on site can also be arranged."
      ],
      "timeline": [
@@ -886,9 +908,168 @@
       ],
       [
        "Today",
-       "IT partner for businesses from local firms to international groups – now also with digital employees"
+       "Regular IT partner for Danish businesses, with a team of experienced consultants and AI agents as digital employees"
       ]
      ]
+    },
+    "who": {
+     "lab": "Who we work for",
+     "h": "Typically 10 to 200 employees.",
+     "hb": "With or without an IT department.",
+     "p": "Our centre of gravity is the mid-sized Danish business. Every size is welcome, and the agreement is shaped around what you need.",
+     "items": [
+      [
+       "Do you have your own IT department?",
+       "Then we add projects, reviews and advice while your own people run day-to-day operations. We know the IT environments of many different businesses from the inside, and that outside view is hard to build internally."
+      ],
+      [
+       "You don't?",
+       "Then we are your IT department – with a regular contact person, a team of experienced technicians behind them and, by agreement, a regular weekly day on site."
+      ]
+     ],
+     "note": "If you are fewer than 10, you are just as welcome."
+    },
+    "teaser": {
+     "lab": "Digital employees",
+     "h": "AI agents that take on routine tasks.",
+     "hb": "A human says yes.",
+     "p": "A digital employee is an AI agent with one defined task. We build it with Microsoft Copilot in your own Microsoft 365, and data stays in the EU.",
+     "items": [
+      [
+       "Shared inbox",
+       "Sorts info@ and orders@, routes each email to the right person and prepares a draft reply."
+      ],
+      [
+       "New employee",
+       "Prepares the account, licence, groups and welcome email from HR's note. IT approves before anything is created."
+      ],
+      [
+       "Invoice against order",
+       "Matches invoices with orders and flags discrepancies for accounts."
+      ]
+     ],
+     "link": "See more AI agent examples"
+    },
+    "aiPage": {
+     "lab": "AI agents",
+     "h1": "AI agents as",
+     "h1b": "digital employees.",
+     "lead": "A digital employee is an AI agent with one defined task. We build it with Microsoft Copilot in your own Microsoft 365, data stays in the EU, and a human says yes before anything is sent, changed or bought.",
+     "copilotLab": "Copilot on EU data",
+     "copilotH": "Built in your own Microsoft 365.",
+     "copilotHb": "With the permissions you already have.",
+     "copilotP": "We build with Microsoft Copilot, so the digital employee works where your data already lives.",
+     "copilot": [
+      [
+       "Data stays at home",
+       "Data stays in your environment and in the EU, and you own the agent."
+      ],
+      [
+       "Permissions first",
+       "Copilot sees what the user can see. That is why we review permissions and sharing before the agent starts."
+      ],
+      [
+       "Under supervision",
+       "We check every month, so permissions and tasks do not drift."
+      ],
+      [
+       "Drafts only",
+       "The agent prepares. Anything to be sent, paid or changed waits for a yes from one of your people."
+      ]
+     ],
+     "rulesH": "Our four rules for AI",
+     "rules": [
+      [
+       "The human decides",
+       "AI proposes, a person approves."
+      ],
+      [
+       "Data stays where it belongs",
+       "We know what AI can access – and what it cannot."
+      ],
+      [
+       "Everything can be checked",
+       "Actions are logged, so you can see what happened."
+      ],
+      [
+       "Start small",
+       "One concrete task that works before the next."
+      ]
+     ],
+     "startLab": "How to get started",
+     "startH": "From a first conversation to your first digital employee",
+     "start": [
+      [
+       "A conversation about your day-to-day",
+       "Which tasks take up time, and where does every hour count most?"
+      ],
+      [
+       "AI and Copilot review",
+       "We map access and permissions and point out three tasks a digital employee could take on."
+      ],
+      [
+       "The first task",
+       "We build, test and launch one digital employee. You choose who says yes."
+      ],
+      [
+       "Oversight",
+       "We check every month and report back when something changes."
+      ]
+     ],
+     "baseNote": "AI depends on stable operations, security and backup.",
+     "baseLink": "See our services",
+     "proLab": "For experienced users",
+     "proH": "Already working with AI?",
+     "proHb": "Let's compare notes.",
+     "proP": "We build and run our own AI agents in daily operations – several agent harnesses side by side, including Hermes Agent, OpenClaw, our own Grok bot and OpenAI Dots – with tools, memory, skills and fixed security rules.",
+     "pro": [
+      [
+       "Agents and orchestration",
+       "Several agents sharing the work – and when one is better than five."
+      ],
+      [
+       "Tools and integrations",
+       "Agents working in mail, calendar, Microsoft 365 and your own systems – with the least privilege possible."
+      ],
+      [
+       "Memory and skills",
+       "What the agent should remember, what it must not, and how it stays transparent."
+      ],
+      [
+       "Security in practice",
+       "Drafts only, approval before action, logging and strict separation between customers."
+      ],
+      [
+       "Choosing models",
+       "Which model for which task – and what it costs."
+      ]
+     ],
+     "faqLab": "Questions",
+     "faqH": "Questions we often hear",
+     "faq": [
+      [
+       "Where is our data when a digital employee works?",
+       "In your own Microsoft 365. We build with Microsoft Copilot and your existing permissions, and data stays in the EU."
+      ],
+      [
+       "Can the digital employee send anything on its own?",
+       "No. It writes drafts and prepares. Anything to be sent, paid or changed waits for approval from one of your people."
+      ],
+      [
+       "Is this only for large companies?",
+       "No. The gain comes from choosing the right tasks – whether you are 10 or 200. We start with one concrete task."
+      ],
+      [
+       "What does it cost?",
+       "The packages above have starting prices. A digital employee is priced by task: setup plus a monthly payment. You know the price before we begin."
+      ],
+      [
+       "Where do we start?",
+       "With a conversation about your day-to-day work. Often the first step is a Microsoft 365 review and a couple of concrete tasks that can be made easier."
+      ]
+     ],
+     "ctaH": "Which task would you give a digital employee?",
+     "ctaHb": "Let’s find it together."
     }
    }
   }
@@ -899,13 +1080,13 @@
     "lab": "IT-drift · sikkerhed · digitale medarbejdere · siden {founded}",
     "h1": "Erfarne IT-specialister.",
     "h1b": "AI-agenter som digitale medarbejdere.",
-    "lead": "Vi driver og sikrer IT for virksomheder med og uden egen IT-afdeling – og sætter digitale medarbejdere i arbejde med mails, tilbud og papirarbejde i jeres egen Microsoft 365. De kan arbejde døgnet rundt. Det, der kræver et ja, venter på en af jeres egne.",
-    "cta2": "Se, hvad en digital medarbejder kan",
+    "lead": "Vi driver og sikrer IT for danske virksomheder – typisk med 10 til 200 medarbejdere, med eller uden egen IT-afdeling. Og vi sætter AI-agenter i arbejde som digitale medarbejdere i jeres egen Microsoft 365. Det, der kræver et ja, venter på en af jeres egne.",
+    "cta2": "Se, hvad vi tager os af",
     "trust": [
      "Siden {founded}",
-     "30+ års erfaring",
-     "Erfaring fra Shell Prelude",
-     "Fast seniorkontakt"
+     "Faste teknikere, der kender jeres systemer",
+     "Fast kontaktperson",
+     "Copilot i jeres egen Microsoft 365"
     ]
    },
    "ai": {
@@ -965,15 +1146,13 @@
       "term": "Pr. måned"
      }
     ],
-    "matureH": "Driftsaftale – eller et blik udefra",
-    "matureP": "Vi kan passe det hele. Har I egen IT-afdeling, supplerer vi med projekter, tjek og sparring. Efter aftale også med en fast ugentlig dag hos jer.",
     "note": "I kender prisen, før vi går i gang."
    },
    "base": {
-    "lab": "Fundamentet",
-    "h": "AI bygger på jeres IT.",
-    "hb": "Den skal kunne holde.",
-    "p": "Den del af vores arbejde er ikke ny, men den betyder mere end nogensinde: drift, sikkerhed, backup og Microsoft 365, passet efter en fast plan.",
+    "lab": "Ydelser",
+    "h": "Drift, der bare kører.",
+    "hb": "Og et hold, der kender jeres systemer.",
+    "p": "Drift, sikkerhed, backup og Microsoft 365 – passet efter en fast plan, så jeres folk kan passe forretningen.",
     "items": [
      [
       "Drift og overvågning",
@@ -994,52 +1173,53 @@
     ],
     "missH": "Den backup, der aldrig startede",
     "missP": "Et job, der aldrig går i gang, giver ingen fejlmelding. Vores overvågning lægger mærke til det alligevel.",
-    "engage": "Vælg en fast aftale eller enkelte opgaver. Vi kan stå for det hele eller arbejde side om side med jeres egen IT-afdeling."
+    "engage": "Vælg en fast driftsaftale eller enkelte opgaver – fra den daglige drift til de større projekter.",
+    "link": "Se alle ydelser"
    },
    "steps": {
     "lab": "Sådan begynder vi",
-    "h": "Fire skridt fra snak til overblik",
+    "h": "Fire skridt fra snak til tryg drift",
     "items": [
      [
       "En uforpligtende snak",
       "Ring eller skriv. Vi kommer også gerne ud til jer."
      ],
      [
-      "Tjek og gennemgang",
-      "AI-værktøjer, adgange, sikkerhed og backup bliver gennemgået, og I får et ærligt billede af tilstanden."
+      "Gennemgang",
+      "Vi ser på jeres IT, sikkerhed, backup og Microsoft 365 og giver jer et ærligt billede af tilstanden."
      ],
      [
       "Plan og aftalt pris",
       "Det vigtigste kommer først, og I kender prisen, inden arbejdet starter."
      ],
      [
-      "Tilsyn og drift",
-      "Vi holder øje løbende og melder tilbage, når noget ændrer sig."
+      "Drift og forbedring",
+      "Vi holder øje løbende, melder tilbage, når noget ændrer sig, og foreslår forbedringer."
      ]
     ]
    },
    "people": {
-    "lab": "Hvem står bag",
-    "quote": "Seniorer, der kender jeres systemer. Og som er vant til, at meget står på spil.",
-    "p": "DataMatrix blev grundlagt i {founded} af Hans Kristiansen, der har arbejdet med IT i mere end 30 år, blandt andet som IT-direktør og medlem af ledelsen i USA. Han er Microsoft-certificeret Azure Administrator Associate. Når Hans holder fri, er det Niels Bertelsen eller Niels Nordal, der tager over.",
-    "cover": "Jeres miljø er dokumenteret, så en af os kan tage over uden at starte forfra.",
+    "lab": "Holdet",
+    "quote": "Erfarne teknikere, der kender jeres systemer – og hinandens arbejde.",
+    "p": "Bag DataMatrix står et fast hold af erfarne IT-konsulenter med specialer i blandt andet netværk, infrastruktur, sikkerhed og Microsoft 365 – og AI-agenter, der tager forarbejdet. I får en fast kontaktperson, og ferie og sygdom klarer holdet. DataMatrix blev grundlagt i {founded} af Hans Kristiansen.",
+    "cover": "Nogle af dem, I møder:",
     "nums": [
      "år som DataMatrix",
      "års erfaring i IT",
-     "fast seniorkontakt"
+     "fast kontaktperson"
     ],
     "team": [
      {
       "name": "Niels Bertelsen",
-      "role": "Konsulent med eget firma",
-      "p": "Mere end 30 års IT-erfaring med netværk som hovedspeciale. Har sammen med Hans bygget infrastrukturen hos den internationale produktionsvirksomhed.",
+      "role": "Konsulent · netværk",
+      "p": "Mere end 30 års IT-erfaring med netværk som hovedspeciale. Har siden 2007 været med til at bygge infrastrukturen hos en international produktionsvirksomhed.",
       "img": "niels-bertelsen",
       "alt": "Niels Bertelsen"
      },
      {
       "name": "Niels Nordal",
-      "role": "Konsulent med eget firma",
-      "p": "Mere end 25 års erfaring med en bred vifte af IT-systemer. Træder til ved ferie, sygdom og travle perioder.",
+      "role": "Konsulent · drift og support",
+      "p": "Mere end 25 års erfaring med drift og support på en bred vifte af IT-systemer.",
       "img": "niels-nordal",
       "alt": "Niels Nordal"
      }
@@ -1054,27 +1234,27 @@
       "Et blik udefra. Vi kender IT-miljøet indefra hos mange forskellige virksomheder, og den bredde er svær at opbygge internt. Vi tager projekter, tjek og sparring, mens jeres egne passer hverdagen."
      ],
      [
-      "Hvor ligger vores data, når en digital medarbejder arbejder?",
-      "I jeres egen Microsoft 365. Vi bygger med Microsoft Copilot og de rettigheder, I allerede har, og data bliver i EU."
+      "Hvad sker der, når vores kontaktperson holder ferie?",
+      "Så tager en af vores andre teknikere over. Jeres miljø er dokumenteret, så ingen starter forfra."
      ],
      [
-      "Kan den digitale medarbejder sende noget selv?",
-      "Nej. Den skriver udkast og forbereder. Det, der skal sendes, betales eller ændres, venter på et ja fra en af jeres egne."
-     ],
-     [
-      "Er vi ikke for små til det her?",
-      "I en lille virksomhed tæller hver time. Vi begynder med én konkret opgave og ser på, hvor en digital medarbejder kan gøre mest gavn hos jer."
+      "Er vi for små – eller for store – til jer?",
+      "Vores tyngdepunkt er virksomheder med 10 til 200 medarbejdere, men vi tilpasser aftalen til jer – fra en fast driftsaftale til enkelte opgaver."
      ],
      [
       "Kommer I ud til os?",
       "Ja. Meget kan klares med fjernsupport, men en fast ugentlig dag hos jer kan aftales."
+     ],
+     [
+      "Hvad med AI?",
+      "Vi sætter AI-agenter i arbejde som digitale medarbejdere i jeres egen Microsoft 365. Intet bliver sendt, ændret eller købt, før et menneske har sagt ja."
      ]
     ]
    },
    "cta": {
     "lab": "Kontakt",
-    "h": "Hvilken opgave skulle en digital medarbejder tage hos jer?",
-    "hb": "Lad os finde den sammen.",
+    "h": "Lad os tage en snak om jeres IT",
+    "hb": "– og om, hvor AI kan hjælpe.",
     "p": "Ring eller skriv, så aftaler vi en kort snak. Den forpligter jer ikke til noget."
    },
    "ui": {
@@ -1086,10 +1266,8 @@
     "illustration": "Illustration",
     "toast1": "Backupjobbet mangler",
     "toast1p": "Intet job startet i nat.",
-    "toast2": "En person får besked",
-    "toast2p": "Den manglende kørsel er opdaget.",
-    "before": "Før",
-    "after": "Efter"
+    "toast2": "En tekniker får besked",
+    "toast2p": "Den manglende kørsel er opdaget."
    },
    "photos": {
     "people-approve": "Hænder ved en bærbar computer, hvor en opgave foreslået af AI-agenter afventer godkendelse.",
@@ -1100,21 +1278,25 @@
     "review-table": "Illustration: Rapport med diagrammer og en fyldepen på et træbord."
    },
    "exp": {
-    "lab": "Erfaring",
+    "lab": "Tryghed",
     "h": "International erfaring, dansk nærhed.",
     "hb": "Samme omhu, uanset om I er 5 eller 500.",
     "items": [
      [
-      "Verdens største flydende anlæg",
-      "Som ekstern konsulent for en international leverandør af maskinovervågning var Hans udsendt til Singapore og Sydkorea på Shells Prelude – verdens største flydende offshoreanlæg, et projekt anslået til omkring 100 mia. kr. Opgaven var nogle af de mest følsomme systemer: vibrationsovervågningen af gasturbinerne."
+      "Fast kontaktperson",
+      "I ved, hvem I ringer til. Bag jeres kontaktperson står holdet, som klarer ferie, sygdom og travle perioder."
      ],
      [
-      "International produktion siden 2007",
-      "Hos en international produktionsvirksomhed har vi siden 2007 bygget og drevet store dele af infrastrukturen – i dag side om side med virksomhedens egen IT-afdeling."
+      "Dokumenteret miljø",
+      "Jeres miljø er beskrevet, så en af vores teknikere kan tage over uden at starte forfra."
      ],
      [
-      "Bredt udsyn",
-      "Vi kender IT-miljøet indefra hos mange forskellige virksomheder. Det giver et blik udefra, som en IT-afdeling sjældent kan få internt."
+      "Overvåget døgnet rundt",
+      "Alarmer og backupkontrol kører døgnet rundt – og vi opdager også den backup, der aldrig startede."
+     ],
+     [
+      "Også de store opgaver",
+      "Vores erfaring rækker fra lokale virksomheder til internationale projekter – blandt andet for Brüel & Kjær Vibro på Shells Prelude-anlæg og siden 2007 hos en international produktionsvirksomhed."
      ]
     ]
    },
@@ -1127,37 +1309,58 @@
     "cases": [
      [
       "Fælles indbakke",
-      "Hver morgen bruger en medarbejder tre kvarter på at sortere og videresende mails fra info@.",
-      "Kl. 7 er mailene sorteret, sendt til den rette og har et udkast til svar. Ti minutters godkendelse."
+      "Sorterer info@ og ordre@, sender videre til den rette og lægger et svarudkast klar."
      ],
      [
-      "Tilbud og ordrebekræftelser",
-      "Sælgeren kopierer fra gamle tilbud og prislisten. En halv time pr. tilbud.",
-      "Udkastet ligger klar ud fra kundens mail og prislisten. Et menneske tjekker og sender."
+      "Tilbud til kunder",
+      "Laver udkast ud fra kundens mail og prislisten. Sælgeren tjekker og sender."
      ],
      [
-      "Bilag og fakturaer",
-      "Fakturaer bliver holdt op mod ordrer i hånden.",
-      "Agenten matcher og markerer afvigelser. Bogholderiet godkender."
+      "Leverandørtilbud",
+      "Stiller tre tilbud op side om side: pris, levering og forbehold."
      ],
      [
-      "Håndbogen, der svarer",
-      "Nye kolleger spørger chefen om de samme ting: ferie, IT, regler.",
-      "Svaret kommer fra jeres egne dokumenter, med et link til kilden."
+      "Faktura mod ordre",
+      "Matcher fakturaer med ordrer og markerer afvigelser til bogholderiet."
      ],
      [
-      "Mødereferat og opfølgning",
-      "Ingen når at skrive referatet, og opgaver bliver glemt.",
+      "Rykkere",
+      "Finder forfaldne fakturaer og skriver venlige rykkere. Bogholderiet trykker send."
+     ],
+     [
+      "Ny medarbejder",
+      "Forbereder konto, licens, grupper og velkomstmail ud fra HR's besked. IT godkender, før noget oprettes."
+     ],
+     [
+      "Fratrædelse",
+      "Laver tjeklisten – luk adgange, overdrag postkasse og filer – så intet bliver glemt."
+     ],
+     [
+      "Mødebooking",
+      "Finder ledige tider i kalenderne og foreslår et møde. I bekræfter."
+     ],
+     [
+      "Mødereferat",
       "Referat og opgaveliste ligger i Teams kort efter mødet. Mødeholderen godkender."
      ],
      [
+      "Håndbogen, der svarer",
+      "Svarer på spørgsmål om ferie, IT og regler ud fra jeres egne dokumenter, med link til kilden."
+     ],
+     [
       "IT-førstehjælp",
-      "\"Printeren virker ikke\" ender hos lederen.",
-      "Agenten guider medarbejderen, opretter sagen hos os med detaljerne og giver videre til et menneske, når det er nødvendigt."
+      "Guider medarbejderen, opretter sagen hos os med detaljerne og giver videre til en tekniker, når det er nødvendigt."
+     ],
+     [
+      "Backup og fornyelser",
+      "Jeres agent læser nattens backuprapporter og holder øje med udløb af licenser, certifikater og aftaler – og skriver kort til jeres IT-ansvarlige, hvad der kræver handling."
      ]
     ],
-    "note": "Eksempler. Tiderne er illustrative og afhænger af jeres hverdag.",
-    "platform": "Bygget i jeres egen Microsoft 365 med Microsoft Copilot. Data bliver i jeres miljø og i EU, og I ejer agenten."
+    "note": "Eksempler. I alle tilfælde siger et menneske ja, inden noget bliver sendt, ændret eller købt.",
+    "platform": "Bygget i jeres egen Microsoft 365 med Microsoft Copilot. Data bliver i jeres miljø og i EU, og I ejer agenten.",
+    "exLab": "Eksempler",
+    "exH": "Tolv hverdagsopgaver,",
+    "exHb": "en digital medarbejder kan tage."
    },
    "aiBundle": {
     "h": "Alt samlet i én aftale: AI-start",
@@ -1167,14 +1370,14 @@
     "role": "Ejer, medlem af ledelsen og senior IT-konsulent",
     "bio": [
      "Hans har arbejdet med IT-systemer og IT-sikkerhed i mere end 30 år. Efter en Bachelor of Science i Management Information Systems fra San Diego State University i 1990 arbejdede han en årrække i USA – først som udvikler af databasesystemer, siden som IT-direktør og medlem af ledelsen.",
-     "Tilbage i Danmark arbejdede han som selvstændig IT-konsulent og grundlagde DataMatrix i {founded}. Opgaverne har spændt fra lokale virksomheder til internationale projekter med meget på spil. Han har certificeringen Microsoft Certified: Azure Administrator Associate (AZ-104).",
-     "Den baggrund præger rådgivningen: IT er ikke bare teknik, men den løsning, der er bedst for brugerne, for driften og for bundlinjen. Hans er personligt involveret i – og ansvarlig for – alle kunder."
+     "Tilbage i Danmark arbejdede han som selvstændig IT-konsulent og grundlagde DataMatrix i {founded}. Opgaverne har spændt fra lokale virksomheder til internationale projekter. Han har certificeringen Microsoft Certified: Azure Administrator Associate (AZ-104).",
+     "Den baggrund præger rådgivningen: IT er ikke bare teknik, men den løsning, der er bedst for brugerne, for driften og for bundlinjen. Som ejer har Hans det overordnede ansvar for alle kundeaftaler."
     ],
-    "expH": "Erfaring fra den tunge ende",
+    "expH": "Erfaring i alle størrelser",
     "exp": [
      [
       "Shell Prelude",
-      "Som ekstern konsulent for en international leverandør af maskinovervågning stod Hans i en årrække for store dele af den interne infrastruktur i Danmark. Han blev udsendt til Singapore og Sydkorea på Shells Prelude – verdens største flydende offshoreanlæg, anslået til omkring 100 mia. kr. – hvor han arbejdede på nogle af de mest følsomme systemer: vibrationsovervågningen af anlæggets gasturbiner."
+      "For vores kunde Brüel & Kjær Vibro, international leverandør af maskinovervågning, stod vi i en årrække for store dele af den interne infrastruktur i Danmark. Hans blev udsendt til Singapore og Sydkorea for at arbejde på vibrationsovervågningen af gasturbinerne på Shells Prelude-anlæg."
      ],
      [
       "International produktionsvirksomhed",
@@ -1185,11 +1388,11 @@
       "Fordi vi arbejder i mange forskellige virksomheder, ser vi, hvad der virker – og hvad der ikke gør – på tværs af brancher og størrelser. Det udsyn er svært at få fra en enkelt IT-afdeling, og det er ofte dér, vi gør den største forskel for kunder med egne IT-folk."
      ]
     ],
-    "teamH": "Holdet bag",
-    "teamP": "Vi arbejder tæt sammen med et fast netværk af erfarne konsulenter med egne firmaer. To af dem kender vores kunder særligt godt:",
+    "teamH": "Nogle af dem, I møder",
+    "teamP": "Vi arbejder som et fast hold af erfarne konsulenter, hver med sit speciale – og med AI-agenter, der tager forarbejdet.",
     "netH": "Når det gælder",
     "net": [
-     "Når Hans holder fri eller er syg, er det Niels Bertelsen eller Niels Nordal, der tager over. Kræver et projekt flere hænder eller et særligt speciale, henter vi folk fra det samme faste netværk.",
+     "Ferie, sygdom og travle perioder klarer holdet, så der er en, der kender jeres miljø. Kræver et projekt flere hænder eller et særligt speciale, trækker vi på de samme faste folk.",
      "Vi dokumenterer hvert kundemiljø, så en kollega kan overtage arbejdet med det samme. Efter aftale kan vi også have en fast ugentlig dag hos jer."
     ],
     "timeline": [
@@ -1215,9 +1418,168 @@
      ],
      [
       "I dag",
-      "IT-partner for virksomheder fra lokale firmaer til internationale koncerner – nu også med digitale medarbejdere"
+      "Fast IT-partner for danske virksomheder, med et hold af erfarne konsulenter og AI-agenter som digitale medarbejdere"
      ]
     ]
+   },
+   "who": {
+    "lab": "Hvem vi er til",
+    "h": "Typisk 10 til 200 medarbejdere.",
+    "hb": "Med eller uden egen IT-afdeling.",
+    "p": "Vores tyngdepunkt er den mellemstore danske virksomhed. Alle størrelser er velkomne, og aftalen bliver skruet sammen efter jeres behov.",
+    "items": [
+     [
+      "Har I egen IT-afdeling?",
+      "Så supplerer vi med projekter, tjek og sparring, mens jeres egne passer hverdagen. Vi kender IT-miljøet indefra hos mange forskellige virksomheder, og det blik udefra er svært at opbygge internt."
+     ],
+     [
+      "Har I ikke?",
+      "Så er vi jeres IT-afdeling – med en fast kontaktperson, et hold af erfarne teknikere bag og efter aftale en fast ugentlig dag hos jer."
+     ]
+    ],
+    "note": "Er I færre end 10, er I lige så velkomne."
+   },
+   "teaser": {
+    "lab": "Digitale medarbejdere",
+    "h": "AI-agenter, der tager de faste opgaver.",
+    "hb": "Et menneske siger ja.",
+    "p": "En digital medarbejder er en AI-agent med én fast opgave. Vi bygger den med Microsoft Copilot i jeres egen Microsoft 365, og data bliver i EU.",
+    "items": [
+     [
+      "Fælles indbakke",
+      "Sorterer info@ og ordre@, sender videre til den rette og lægger et svarudkast klar."
+     ],
+     [
+      "Ny medarbejder",
+      "Forbereder konto, licens, grupper og velkomstmail ud fra HR's besked. IT godkender, før noget oprettes."
+     ],
+     [
+      "Faktura mod ordre",
+      "Matcher fakturaer med ordrer og markerer afvigelser til bogholderiet."
+     ]
+    ],
+    "link": "Se flere eksempler på AI-agenter"
+   },
+   "aiPage": {
+    "lab": "AI-agenter",
+    "h1": "AI-agenter som",
+    "h1b": "digitale medarbejdere.",
+    "lead": "En digital medarbejder er en AI-agent med én fast opgave. Vi bygger den med Microsoft Copilot i jeres egen Microsoft 365, data bliver i EU, og et menneske siger ja, før noget sendes, ændres eller købes.",
+    "copilotLab": "Copilot på EU-data",
+    "copilotH": "Bygget i jeres egen Microsoft 365.",
+    "copilotHb": "Med de rettigheder, I allerede har.",
+    "copilotP": "Vi bygger med Microsoft Copilot, så den digitale medarbejder arbejder dér, hvor jeres data allerede ligger.",
+    "copilot": [
+     [
+      "Data bliver hjemme",
+      "Data bliver i jeres miljø og i EU, og I ejer agenten."
+     ],
+     [
+      "Rettigheder først",
+      "Copilot kan se det, brugeren kan se. Derfor gennemgår vi rettigheder og deling, før agenten går i gang."
+     ],
+     [
+      "Under opsyn",
+      "Vi holder øje hver måned, så rettigheder og opgaver ikke glider."
+     ],
+     [
+      "Kun udkast",
+      "Agenten forbereder. Det, der skal sendes, betales eller ændres, venter på et ja fra en af jeres egne."
+     ]
+    ],
+    "rulesH": "Vores fire spilleregler for AI",
+    "rules": [
+     [
+      "Mennesket bestemmer",
+      "AI foreslår, en medarbejder godkender."
+     ],
+     [
+      "Data bliver, hvor de hører til",
+      "Vi ved, hvad AI har adgang til — og hvad den ikke har."
+     ],
+     [
+      "Alt kan efterprøves",
+      "Handlinger logges, så man kan se, hvad der er sket."
+     ],
+     [
+      "Start småt",
+      "Én konkret opgave, der virker, før den næste."
+     ]
+    ],
+    "startLab": "Sådan kommer I i gang",
+    "startH": "Fra første snak til første digitale medarbejder",
+    "start": [
+     [
+      "En snak om jeres hverdag",
+      "Hvilke opgaver fylder, og hvor tæller hver time mest?"
+     ],
+     [
+      "AI- og Copilot-tjek",
+      "Vi kortlægger adgange og rettigheder og peger på tre opgaver, en digital medarbejder kunne tage."
+     ],
+     [
+      "Første opgave",
+      "Vi bygger, tester og sætter én digital medarbejder i gang. I vælger, hvem der siger ja."
+     ],
+     [
+      "Tilsyn",
+      "Vi holder øje hver måned og melder tilbage, når noget ændrer sig."
+     ]
+    ],
+    "baseNote": "AI bygger på stabil drift, sikkerhed og backup.",
+    "baseLink": "Se vores ydelser",
+    "proLab": "For de øvede",
+    "proH": "Allerede i gang med AI?",
+    "proHb": "Så lad os sparre.",
+    "proP": "Vi bygger og driver vores egne AI-agenter i den daglige drift — flere agent-harnesses side om side, bl.a. Hermes Agent, OpenClaw, vores egen Grok-bot og OpenAI Dots — med værktøjer, hukommelse, skills og faste sikkerhedsregler. Vi kender både mulighederne og faldgruberne indefra.",
+    "pro": [
+     [
+      "Agenter og orkestrering",
+      "Flere agenter, der deler arbejdet — og hvornår én er bedre end fem."
+     ],
+     [
+      "Værktøjer og integrationer",
+      "Agenter, der arbejder i mail, kalender, Microsoft 365 og jeres egne systemer — med mindst mulige rettigheder."
+     ],
+     [
+      "Hukommelse og skills",
+      "Hvad agenten skal huske, hvad den ikke må, og hvordan det forbliver gennemsigtigt."
+     ],
+     [
+      "Sikkerhed i praksis",
+      "Kun udkast, godkendelse før handling, logning og skarp adskillelse mellem kunder."
+     ],
+     [
+      "Modelvalg",
+      "Hvilken model til hvilken opgave — og hvad det koster."
+     ]
+    ],
+    "faqLab": "Spørgsmål",
+    "faqH": "Det bliver vi ofte spurgt om",
+    "faq": [
+     [
+      "Hvor ligger vores data, når en digital medarbejder arbejder?",
+      "I jeres egen Microsoft 365. Vi bygger med Microsoft Copilot og de rettigheder, I allerede har, og data bliver i EU."
+     ],
+     [
+      "Kan den digitale medarbejder sende noget selv?",
+      "Nej. Den skriver udkast og forbereder. Det, der skal sendes, betales eller ændres, venter på et ja fra en af jeres egne."
+     ],
+     [
+      "Er det kun for store virksomheder?",
+      "Nej. Gevinsten kommer af at vælge de rigtige opgaver – uanset om I er 10 eller 200. Vi begynder med én konkret opgave."
+     ],
+     [
+      "Hvad koster det?",
+      "Pakkerne ovenfor har startpriser. En digital medarbejder prissættes efter opgaven: opsætning plus en månedlig betaling. I kender prisen, før vi går i gang."
+     ],
+     [
+      "Hvor starter vi?",
+      "Med en snak om jeres hverdag. Ofte er første skridt en gennemgang af Microsoft 365 og et par konkrete opgaver, der kan lettes."
+     ]
+    ],
+    "ctaH": "Hvilken opgave skulle en digital medarbejder tage hos jer?",
+    "ctaHb": "Lad os finde den sammen."
    }
   }
  }
